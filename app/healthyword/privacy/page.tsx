@@ -14,7 +14,7 @@ export default function HealThyWordPrivacy() {
         <h1>HealThyWord Privacy Policy</h1>
 
         <p className="text-muted" style={{ fontSize: 12 }}>
-          Last updated: December 23, 2026
+          Last updated: December 24, 2026
         </p>
 
         <p>
@@ -154,7 +154,7 @@ export default function HealThyWordPrivacy() {
         <h3>9. Your choices and rights</h3>
 
         <p>
-          You can edit or delete content in the app, turn off notifications and permissions in your device settings, and ask us for a copy of your information, a correction or deletion. Depending on where you live, you may have further rights, including to object to or limit some processing, to withdraw consent, and to complain to your data protection authority. Where the law requires a legal basis, we rely on your consent (including for information about religious belief or health that you choose to write), on providing the service you asked for, and on our legitimate interest in keeping it secure.
+          You can edit your journal entries in the app and turn off notifications and permissions in your device settings. To have a particular journal entry, VentEase conversation or other content deleted, email us. You can also ask us for a copy of your information, a correction or deletion. Depending on where you live, you may have further rights, including to object to or limit some processing, to withdraw consent, and to complain to your data protection authority. Where the law requires a legal basis, we rely on your consent (including for information about religious belief or health that you choose to write), on providing the service you asked for, and on our legitimate interest in keeping it secure.
         </p>
 
         <h3>10. Children</h3>
